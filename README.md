@@ -8,7 +8,7 @@ This project demonstrates state management with Context API, cart persistence us
 
 ## 🚀 Live Demo
 
-(Agregarás aquí el link cuando lo deployemos)
+(https://modern-ecommerce-ui-sigma.vercel.app)
 
 ---
 
